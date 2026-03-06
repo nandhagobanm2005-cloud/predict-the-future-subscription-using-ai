@@ -1,0 +1,144 @@
+# ⚡ Code Rushers — AI Revenue Forecasting System
+### Complete Project Structure & Setup Guide
+
+---
+
+## 📁 FOLDER STRUCTURE
+
+```
+coderushers-project/
+│
+├── 📂 frontend/                   ← All browser files (HTML/CSS/JS)
+│   ├── login.html                 ← Login & Register page
+│   └── dashboard.html             ← Main revenue dashboard
+│
+├── 📂 backend/                    ← Python Flask REST API
+│   ├── __init__.py
+│   └── api_server.py              ← 12 API endpoints
+│
+├── 📂 ml/                         ← Python ML / AI engine
+│   ├── __init__.py
+│   └── forecasting_engine.py      ← MRR forecast, churn scoring, insights
+│
+├── 📂 database/                   ← Data storage layer
+│   ├── schema.sql                 ← SQL table definitions (PostgreSQL/SQLite)
+│   └── db_manager.py              ← Python database CRUD operations
+│
+├── 📂 tests/                      ← Automated test suite
+│   └── test_engine.py             ← 35 unit tests (all pass ✅)
+│
+├── 📂 config/                     ← Configuration files
+│   ├── requirements.txt           ← Python package list
+│   └── .env.example               ← Environment variable template
+│
+├── 📂 docs/                       ← Documentation (add your notes here)
+│
+├── .gitignore                     ← Files excluded from Git
+├── start.sh                       ← One-command startup script
+└── README.md                      ← This file
+```
+
+---
+
+## 🚀 QUICK START
+
+### Option A — Frontend Only (Zero setup)
+```
+1. Open frontend/login.html in any browser
+2. Done! No server needed.
+```
+
+### Option B — Full Stack (Python backend)
+```bash
+# Run everything with one command:
+bash start.sh
+
+# Or step by step:
+pip install -r config/requirements.txt
+python3 database/db_manager.py
+python3 backend/api_server.py
+```
+Then open `frontend/login.html` in your browser.
+
+---
+
+## 🔑 LOGIN CREDENTIALS (Demo)
+
+| Email | Password | Plan |
+|-------|----------|------|
+| admin@coderushers.com | Admin@123 | 👑 Premium |
+| demo@coderushers.com | Demo@1234 | 🚀 Medium |
+| test@example.com | Test@1234 | ⭐ Normal |
+
+---
+
+## 🌐 LANGUAGES & FILES
+
+| Language | Files | What it does |
+|----------|-------|--------------|
+| **HTML** | `frontend/login.html`, `frontend/dashboard.html` | Page structure & UI |
+| **CSS** | Embedded in HTML files | Styling, animations, dark theme |
+| **JavaScript** | Embedded in HTML files | Charts, interactivity, API calls |
+| **Python** | `backend/`, `ml/`, `database/`, `tests/` | API, ML engine, DB, tests |
+| **SQL** | `database/schema.sql` | Database tables & queries |
+
+---
+
+## 🔌 API ENDPOINTS
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | /api/health | Server status |
+| GET | /api/subscribers | All subscribers |
+| POST | /api/subscribers | Add subscriber + AI detection |
+| PUT | /api/subscribers/:id | Update subscriber |
+| DELETE | /api/subscribers/:id | Remove subscriber |
+| GET | /api/revenue/kpis | MRR, ARR, ARPU, NRR |
+| GET | /api/forecast?months=12 | Revenue forecast |
+| POST | /api/forecast/month | Forecast specific month |
+| GET | /api/churn/scores | Churn risk for all users |
+| GET | /api/insights | AI revenue insights |
+| GET | /api/plans | Plan definitions + stats |
+
+---
+
+## 💳 SUBSCRIPTION PLANS
+
+| Plan | Price | Churn Risk | LTV |
+|------|-------|------------|-----|
+| ⭐ Normal | $29/mo | Medium | $348 |
+| 🚀 Medium | $79/mo | Low | $948 |
+| 👑 Premium | $199/mo | Very Low | $2,388 |
+
+---
+
+## 🧪 TESTS
+
+```bash
+python3 tests/test_engine.py
+# → 35/35 tests pass ✅
+```
+
+Tests cover: Subscriber model, Revenue Calculator,
+Forecast Engine, Churn Predictor, Insight Generator.
+
+---
+
+## 📦 WHERE TO SAVE YOUR OWN CODE
+
+| What you're adding | Where to save it |
+|--------------------|-----------------|
+| New HTML page | `frontend/yourpage.html` |
+| New CSS styles | `frontend/styles.css` |
+| New JS feature | `frontend/app.js` |
+| New API endpoint | `backend/api_server.py` |
+| New ML model | `ml/your_model.py` |
+| New DB table | `database/schema.sql` |
+| New DB queries | `database/db_manager.py` |
+| New tests | `tests/test_yourfeature.py` |
+| New Python package | `config/requirements.txt` |
+| Secrets / API keys | `config/.env` |
+
+---
+
+*⚡ Code Rushers — Built with Python, JavaScript, HTML, CSS & SQL*
